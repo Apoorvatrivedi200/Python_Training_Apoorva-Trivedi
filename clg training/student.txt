@@ -1,0 +1,7 @@
+Students and their marks
+students	Marks
+Apoorva		99
+Yash		82
+Arpita		92
+Arnav		70
+John		88
